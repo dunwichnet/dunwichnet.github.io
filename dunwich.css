@@ -1,0 +1,21 @@
+body, td, th { font-family: Arial, Helvetica, sans-serif; font-size: 14px }
+p { margin-top: 8px; margin-bottom: 12px; line-height: 135% }
+li { margin-bottom: 5px; line-height: 130% }
+h1 { font-family: "Times New Roman", Times, serif; color: #000080;
+     font-size: 27px; margin: 0 0 6px 0 }
+h2 { color: #000080; font-size: 16px; margin: 15px 0 5px 0 }
+.name { font-family: "Times New Roman", Times, serif; font-size: 52px;
+        font-weight: bold; font-style: italic; color: #000080 }
+.services { font-size: 16px; letter-spacing: 6px; font-weight: bold; color: #000080 }
+.slogan { font-family: "Times New Roman", Times, serif; font-size: 20px; font-style: italic }
+.group { font-size: 13px; font-weight: bold; color: white }
+.item { font-size: 13px; border-top: 1px solid white; border-bottom: 1px solid #b8b8b8 }
+.bar { background-image: url(images/bar.gif); background-repeat: no-repeat;
+       color: white; font-size: 16px; font-weight: bold }
+.small { font-size: 12px }
+.fine { font-size: 11px }
+.date { font-size: 13px; font-weight: bold; color: #000080 }
+.story img { vertical-align: middle }
+.story { border-bottom: 1px solid #cccccc }
+.rate { font-size: 33px }
+.offer { font-size: 18px }
